@@ -42,6 +42,7 @@ export async function generateMetadata({ params }: PageProps<"/e/[slug]">): Prom
   return {
     title,
     description: datos.empresa.descripcion,
+    alternates: { canonical: `/e/${slug}` },
     openGraph: {
       title,
       description: datos.empresa.descripcion ?? undefined,

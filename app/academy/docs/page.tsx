@@ -13,6 +13,7 @@ import { PLANTILLAS } from "@/lib/plantillas";
 export const metadata: Metadata = {
   title: "Docs · Academy — Pecera",
   description: "Templates rellenables para tu Dataroom, documentos legales explicados y el glosario del ecosistema.",
+  alternates: { canonical: "/academy/docs" },
 };
 
 const SUBTITULO = "font-display text-sm font-semibold uppercase tracking-wide text-tinta/50";

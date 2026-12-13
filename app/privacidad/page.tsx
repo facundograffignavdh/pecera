@@ -8,6 +8,7 @@ import PaginaLegal, { CLASE_ENLACE, CONTACTO_PRIVACIDAD, Seccion } from "@/compo
 export const metadata: Metadata = {
   title: "Política de privacidad — Pecera",
   description: "Qué datos guarda Pecera, para qué los usa, qué es público y cómo ejercer tus derechos.",
+  alternates: { canonical: "/privacidad" },
 };
 
 const INDICE = [

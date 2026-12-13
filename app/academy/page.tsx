@@ -9,6 +9,7 @@ import { AVISO_EDUCATIVO, LECCIONES } from "@/lib/essentials";
 export const metadata: Metadata = {
   title: "Academy — Pecera",
   description: "Startup Essentials: problema, mercado, modelo de negocio, métricas y fundraising, con templates para tu Dataroom.",
+  alternates: { canonical: "/academy" },
 };
 
 /** Academy → Startup Essentials. Estática; el progreso de la sesión llega al montar. */

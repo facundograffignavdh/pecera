@@ -9,6 +9,7 @@ import PaginaLegal, { CLASE_ENLACE, CONTACTO_PRIVACIDAD, Seccion } from "@/compo
 export const metadata: Metadata = {
   title: "Condiciones de uso — Pecera",
   description: "Qué es Pecera, qué podés publicar, qué permiso nos das y cómo dar de baja tu cuenta.",
+  alternates: { canonical: "/terminos" },
 };
 
 const INDICE = [
