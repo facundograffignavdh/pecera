@@ -23,6 +23,7 @@ export async function generateMetadata({ params }: PageProps<"/eventos/[slug]">)
   return {
     title: `${evento.nombre} — Pecera`,
     description: evento.bajada,
+    alternates: { canonical: `/eventos/${slug}` },
     openGraph: { title: `${evento.nombre} — Pecera`, description: evento.bajada },
   };
 }

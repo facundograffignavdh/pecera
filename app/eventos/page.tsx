@@ -9,6 +9,7 @@ import { CATEGORIAS_EVENTO, EVENTO_ACTUAL, getEventoDefinido } from "@/lib/event
 export const metadata: Metadata = {
   title: "Eventos — Pecera",
   description: "Ferias, networking, pitch events, workshops y demo days del ecosistema.",
+  alternates: { canonical: "/eventos" },
 };
 
 /**

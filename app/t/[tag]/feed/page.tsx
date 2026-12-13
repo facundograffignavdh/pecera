@@ -15,7 +15,9 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/t/[tag]/feed">): Promise<Metadata> {
   const { tag } = await params;
-  return { title: `#${normalizarTag(decodeURIComponent(tag))} en video — Pecera` };
+  const limpio = normalizarTag(decodeURIComponent(tag));
+  // Mismos pitches que /t/tag en otro formato: Google indexa la grilla.
+  return { title: `#${limpio} en video — Pecera`, alternates: { canonical: `/t/${encodeURIComponent(limpio)}` } };
 }
 
 /** Los pitches de un hashtag como feed vertical, del más nuevo al más viejo. */

@@ -21,6 +21,8 @@ export async function generateMetadata({ params }: PageProps<"/t/[tag]">): Promi
   return {
     title: `#${limpio} — Pecera`,
     description: `Todos los pitches con #${limpio} en Pecera.`,
+    // /t/Feria21 y /t/feria21 muestran lo mismo: la canónica es el tag normalizado.
+    alternates: { canonical: `/t/${encodeURIComponent(limpio)}` },
   };
 }
 

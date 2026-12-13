@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   title: "Cofundadores y networking — Pecera",
   description:
     "Encontrá socio/a para tu proyecto y hacé networking en la Feria 21: qué buscás, qué ofrecés y con quién encajás.",
+  alternates: { canonical: "/cofundadores" },
 };
 
 /**

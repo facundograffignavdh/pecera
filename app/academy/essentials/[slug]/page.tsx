@@ -16,7 +16,13 @@ export const dynamicParams = false;
 export async function generateMetadata({ params }: PageProps<"/academy/essentials/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const l = leccion(slug);
-  return l ? { title: `${l.titulo} · Academy — Pecera`, description: l.bajada } : {};
+  return l
+    ? {
+        title: `${l.titulo} · Academy — Pecera`,
+        description: l.bajada,
+        alternates: { canonical: `/academy/essentials/${l.slug}` },
+      }
+    : {};
 }
 
 const SUBTITULO = "font-display text-sm font-semibold uppercase tracking-wide text-tinta/50";

@@ -41,6 +41,8 @@ export async function generateMetadata({ params }: PageProps<"/p/[slug]">): Prom
   return {
     title,
     description: perfil.descripcion,
+    // Las tarjetas NFC abren /p/slug?src=nfc&t=…: la canónica es siempre el perfil limpio.
+    alternates: { canonical: `/p/${slug}` },
     openGraph: {
       title,
       description: perfil.descripcion,

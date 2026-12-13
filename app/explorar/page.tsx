@@ -23,6 +23,7 @@ const MAS = [
 export const metadata: Metadata = {
   title: "Explorar startups, inversores y aliados — Pecera",
   description: "Directorio del ecosistema: startups, inversores por tesis y portfolio, y aliados por servicio y experiencia.",
+  alternates: { canonical: "/explorar" },
 };
 
 /**
